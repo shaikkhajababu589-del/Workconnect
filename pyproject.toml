@@ -1,0 +1,21 @@
+[project]
+name = "work-connect"
+version = "1.0.0"
+description = "Work Connect - Local Skilled Workers & Live Radar Mobile App built with Flet (Flutter for Python)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=1.1.4",
+]
+
+[tool.flet]
+org = "com.workconnect"
+product = "Work Connect"
+company = "Work Connect"
+copyright = "Copyright (c) 2026 Work Connect"
+
+[tool.flet.app]
+path = "src"
+
+[tool.flet.android.manifest_application]
+usesCleartextTraffic = "true"
